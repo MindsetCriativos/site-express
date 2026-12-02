@@ -56,10 +56,9 @@ b { font-weight: 500; color: var(--branco); }
 .btn-sec svg { width: 18px; height: 18px; }
 
 /* ---------- logo ---------- */
-.logo { display: inline-flex; align-items: center; gap: 10px; }
-.logo-icone { width: 32px; height: 32px; flex: 0 0 auto; }
-.logo-texto { font-family: "Gabarito", var(--marca); font-weight: 900; font-size: 23px; letter-spacing: -.025em; line-height: 1; color: var(--branco); white-space: nowrap; }
-.logo-texto i { font-style: normal; color: #2F86FF; }
+.logo { display: inline-flex; align-items: center; gap: 9px; }
+.logo-icone { width: 27px; height: 27px; flex: 0 0 auto; }
+.logo-texto { font-family: "Outfit", var(--marca); font-weight: 500; font-size: 25px; letter-spacing: -.02em; line-height: 1; color: #D6D8DE; white-space: nowrap; padding-bottom: 3px; }
 
 /* ---------- menu (800x76, topo 12, canto 30) ---------- */
 .menu { position: fixed; top: 12px; left: 50%; transform: translateX(-50%); z-index: 50; width: min(800px, calc(100% - 32px)); height: 76px; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px; border-radius: 30px; background: rgba(1,2,5,.9); box-shadow: inset 0 0 0 1px rgba(255,255,255,.1); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
