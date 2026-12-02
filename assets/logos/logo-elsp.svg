@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 128" role="img" aria-label="ELSP Eletrônica São Paulo — Assistência técnica especializada">
+  <defs>
+    <radialGradient id="esfera" cx="38%" cy="32%" r="70%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".45" stop-color="#dfe3ea"/>
+      <stop offset=".8" stop-color="#8f96a3"/>
+      <stop offset="1" stop-color="#4b5262"/>
+    </radialGradient>
+    <radialGradient id="bolinha" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".6" stop-color="#c9ced8"/>
+      <stop offset="1" stop-color="#666d7b"/>
+    </radialGradient>
+    <linearGradient id="orbita" x1="0" x2="1">
+      <stop offset="0" stop-color="#9aa1ae"/>
+      <stop offset=".5" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#9aa1ae"/>
+    </linearGradient>
+    <linearGradient id="letras" x1="0" x2="1">
+      <stop offset="0" stop-color="#2f62e0"/>
+      <stop offset=".3" stop-color="#9cb8ff"/>
+      <stop offset=".46" stop-color="#ffffff"/>
+      <stop offset=".6" stop-color="#ffd6d6"/>
+      <stop offset=".72" stop-color="#ff4b52"/>
+      <stop offset="1" stop-color="#d4151d"/>
+    </linearGradient>
+    <clipPath id="clipLetras"><text x="146" y="70" font-family="'Archivo Black', 'Arial Black', sans-serif" font-size="66" font-style="italic" letter-spacing="-2" transform="skewX(-10)">ELSP</text></clipPath>
+  </defs>
+
+  <!-- átomo -->
+  <g transform="translate(64 64)">
+    <g fill="none" stroke="url(#orbita)" stroke-width="3.2" opacity=".95">
+      <ellipse rx="56" ry="17" transform="rotate(-30)"/>
+      <ellipse rx="56" ry="17" transform="rotate(30)"/>
+      <ellipse rx="56" ry="17" transform="rotate(90)"/>
+    </g>
+    <circle r="27" fill="url(#esfera)"/>
+    <ellipse cx="-8" cy="-11" rx="10" ry="6" fill="#fff" opacity=".7"/>
+    <circle cx="0" cy="-55" r="8" fill="url(#bolinha)"/>
+    <circle cx="-48" cy="28" r="8" fill="url(#bolinha)"/>
+    <circle cx="48" cy="28" r="8" fill="url(#bolinha)"/>
+  </g>
+
+  <!-- ELSP -->
+  <g clip-path="url(#clipLetras)">
+    <rect x="120" y="10" width="300" height="70" fill="url(#letras)"/>
+    <rect x="120" y="36" width="300" height="3" fill="#0a1a5c" opacity=".55"/>
+    <rect x="120" y="47" width="300" height="2" fill="#0a1a5c" opacity=".35"/>
+  </g>
+  <path d="M136 76 L238 76 L234 84 L132 84 Z" fill="#e0262c"/>
+  <text x="262" y="84" font-family="'Archivo Narrow', 'Arial Narrow', sans-serif" font-size="13" font-style="italic" fill="#ffffff" opacity=".9">desde 1977</text>
+
+  <!-- nome -->
+  <text x="134" y="106" font-family="'Libre Baskerville', 'Times New Roman', serif" font-weight="700" font-size="21" fill="#ffffff">Eletrônica São Paulo</text>
+  <text x="134" y="124" font-family="'Libre Baskerville', 'Times New Roman', serif" font-weight="700" font-size="12.5" fill="#d7deef">Assistência técnica especializada</text>
+</svg>
