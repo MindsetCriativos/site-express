@@ -152,3 +152,41 @@ $$(".estrelas").forEach(box => {
   $$("[data-fechar]", modal).forEach(b => b.addEventListener("click", fecha));
   addEventListener("keydown", e => { if (e.key === "Escape" && !modal.hidden) fecha(); });
 })();
+
+/* ---------- vídeo de vendas (VSL) ----------
+   Começa sozinho sem som; "clique para ouvir" volta pro início com som.
+   Não dá pra avançar nem voltar (sem controles; qualquer pulo é desfeito).
+   Clique no vídeo só pausa/continua. A barra corre rápido no começo e devagar depois. */
+(() => {
+  const box = $("#vsl"), v = $("#vslVideo"), barra = $("#vslBarra");
+  if (!box || !v) return;
+  let ok = 0; // último tempo "legítimo"
+  const prog = (p) => Math.pow(Math.min(1, Math.max(0, p)), 0.4); // 10% do vídeo = 40% da barra
+  const tique = () => {
+    if (v.duration) barra.style.width = (prog(v.currentTime / v.duration) * 100).toFixed(2) + "%";
+    if (!v.seeking && Math.abs(v.currentTime - ok) < 1.5) ok = v.currentTime;
+    requestAnimationFrame(tique);
+  };
+  requestAnimationFrame(tique);
+  v.addEventListener("seeking", () => { if (Math.abs(v.currentTime - ok) > 0.5) v.currentTime = ok; });
+  v.addEventListener("ratechange", () => { if (v.playbackRate !== 1) v.playbackRate = 1; });
+  v.addEventListener("contextmenu", (e) => e.preventDefault());
+  v.addEventListener("keydown", (e) => e.preventDefault());
+  v.addEventListener("ended", () => { box.classList.add("acabou"); box.classList.remove("pausado"); });
+
+  // começa mudo quando aparece na tela
+  const tocar = () => v.play().catch(() => {});
+  new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting && !box.classList.contains("com-som") && v.paused && !box.classList.contains("acabou")) tocar();
+  }), { threshold: 0.4 }).observe(box);
+
+  $("#vslSom").addEventListener("click", () => {
+    ok = 0; v.currentTime = 0; v.muted = false; box.classList.add("com-som"); tocar();
+  });
+  const alterna = () => {
+    if (!box.classList.contains("com-som") || box.classList.contains("acabou")) return;
+    if (v.paused) { tocar(); box.classList.remove("pausado"); } else { v.pause(); box.classList.add("pausado"); }
+  };
+  v.addEventListener("click", alterna);
+  $("#vslPausa").addEventListener("click", alterna);
+})();

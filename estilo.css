@@ -553,3 +553,36 @@ b { font-weight: 500; color: var(--branco); }
   .menu.aberto .menu-abrir span:last-child { transform: translateY(-4px) rotate(-45deg); }
 }
 @media (max-width: 760px) { .menu-links { top: 70px; } }
+
+/* ---------- vídeo de vendas (VSL): sem avançar/voltar, barra rápida no começo ---------- */
+.vsl-moldura { padding-bottom: 70px; }
+.vsl-moldura::after { content: ""; position: absolute; left: 50%; top: 260px; width: 1100px; height: 600px; transform: translateX(-50%); background: radial-gradient(50% 50% at 50% 50%, rgba(0,107,255,.22), transparent 70%); pointer-events: none; }
+.vsl { position: relative; z-index: 2; max-width: 1000px; margin: 0 auto; padding: 2px; border-radius: 26px; background: linear-gradient(180deg, rgba(169,205,255,.55), rgba(0,107,255,.35) 40%, rgba(255,255,255,.06)); box-shadow: 0 40px 120px rgba(0,0,0,.6), 0 0 80px rgba(0,107,255,.18); }
+.vsl-caixa { position: relative; aspect-ratio: 16 / 9; border-radius: 24px; overflow: hidden; background: #000; }
+.vsl-caixa video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; cursor: pointer; }
+.vsl-capa, .vsl-pausa { position: absolute; inset: 0; display: grid; place-items: center; z-index: 3; cursor: pointer; }
+.vsl-capa { background: rgba(1,2,5,.35); }
+.vsl-aviso { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 28px 40px; border-radius: 24px; background: rgba(0,107,255,.88); box-shadow: 0 20px 60px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.35); color: #fff; font-size: 18px; font-weight: 500; animation: vslPulsa 1.6s ease-in-out infinite; }
+.vsl-aviso b { font-family: var(--titulo); font-weight: 900; text-transform: uppercase; font-size: 26px; line-height: 1; letter-spacing: -.02em; }
+.vsl-som svg { width: 64px; height: 64px; }
+@keyframes vslPulsa { 50% { transform: scale(1.04); } }
+.vsl-pausa { background: rgba(1,2,5,.55); opacity: 0; pointer-events: none; transition: opacity .25s; }
+.vsl.pausado .vsl-pausa { opacity: 1; pointer-events: auto; }
+.vsl-pausa span { display: inline-flex; align-items: center; gap: 12px; height: 64px; padding: 0 30px; border-radius: 18px; background: var(--azul); font-size: 18px; font-weight: 500; box-shadow: 0 16px 40px rgba(0,107,255,.4); }
+.vsl-pausa svg { width: 24px; height: 24px; }
+.vsl-fim { position: absolute; inset: 0; z-index: 4; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 26px; background: rgba(1,2,5,.78); backdrop-filter: blur(6px); }
+.vsl.acabou .vsl-fim { display: flex; }
+.vsl.com-som .vsl-capa { display: none; }
+.vsl-barra { position: absolute; left: 0; right: 0; bottom: 0; height: 7px; z-index: 5; background: rgba(255,255,255,.12); pointer-events: none; }
+.vsl-barra i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--azul), #12E0F0); box-shadow: 0 0 12px rgba(18,224,240,.6); }
+@media (max-width: 760px) {
+  .vsl { border-radius: 18px; }
+  .vsl-caixa { border-radius: 16px; }
+  .vsl-aviso { padding: 10px 16px; gap: 4px; font-size: 12px; border-radius: 12px; }
+  .vsl-moldura { padding-bottom: 24px; }
+  .vsl-aviso b { font-size: 14px; }
+  .vsl-som svg { width: 28px; height: 28px; }
+  .vsl-pausa span { height: 50px; font-size: 15px; padding: 0 20px; }
+  .vsl-barra { height: 5px; }
+  .vsl-fim { gap: 14px; }
+}

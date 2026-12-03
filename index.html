@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Gabarito:wght@900&family=Outfit:wght@500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=202612021530">
+<link rel="stylesheet" href="estilo.css?v=202612031830">
 </head>
 <body>
 
@@ -86,6 +86,34 @@
   <div class="prova">
     <span class="prova-bolas"><img src="assets/banners/b02.webp" alt=""><img src="assets/banners/b07.webp" alt=""><img src="assets/banners/b10.webp" alt=""></span>
     <p>Design exclusivo <span>pra cada marca, <br>feito do zero</span></p>
+  </div>
+</section>
+
+<!-- ============ VÍDEO (VSL) ============ -->
+<section class="moldura-sec vsl-sec" id="video">
+  <div class="moldura grade-fundo vsl-moldura">
+    <div class="cab">
+      <span class="selo"><i><svg viewBox="0 0 24 24"><use href="#i-play"/></svg></i><span>Assista antes de continuar</span></span>
+      <h2 class="titulo">Como ter um site profissional <br>por R$250 em 2 dias</h2>
+    </div>
+    <div class="vsl" id="vsl">
+      <div class="vsl-caixa">
+        <video id="vslVideo" src="assets/vsl/vsl-site.mp4" poster="assets/vsl/capa.jpg" playsinline muted preload="metadata" disablepictureinpicture controlslist="nodownload noplaybackrate nofullscreen" tabindex="-1"></video>
+        <button class="vsl-capa" id="vslSom" aria-label="Clique para ouvir">
+          <span class="vsl-aviso">
+            <b>Seu vídeo já começou</b>
+            <span class="vsl-som"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <span>Clique para ouvir</span>
+          </span>
+        </button>
+        <button class="vsl-pausa" id="vslPausa" aria-label="Continuar assistindo"><span><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg>Continuar assistindo</span></button>
+        <div class="vsl-fim" id="vslFim">
+          <p class="titulo t-28">Agora é com você</p>
+          <a href="#planos" class="btn">Quero meu site</a>
+        </div>
+        <div class="vsl-barra"><i id="vslBarra"></i></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -348,6 +376,6 @@
   </div>
 </div>
 
-<script src="app.js?v=202612021530"></script>
+<script src="app.js?v=202612031830"></script>
 </body>
 </html>
