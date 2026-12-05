@@ -1,6 +1,6 @@
 /* Site Express */
 // Número do WhatsApp: só números, com 55 + DDD (ex.: "5511999999999"). Vazio = o WhatsApp abre pra escolher o contato.
-const WHATSAPP = "";
+const WHATSAPP = "5519998565950";
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
