@@ -83,6 +83,10 @@ svg{width:1em;height:1em}
 .icone{flex:none;width:50px;height:50px;border-radius:15px;display:grid;place-items:center;font-size:24px;position:relative}
 .icone-azul{background:linear-gradient(145deg,#4C9DFF,#006BFF 55%,#0047B3);box-shadow:0 8px 22px -6px rgba(0,107,255,.75),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -2px 4px rgba(0,0,0,.25)}
 .icone-insta{background:radial-gradient(circle at 30% 107%,#FDF497 0%,#FDF497 5%,#FD5949 45%,#D6249F 60%,#285AEB 90%);box-shadow:0 8px 22px -6px rgba(214,36,159,.6),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -2px 4px rgba(0,0,0,.2)}
+.icone-wpp{background:linear-gradient(145deg,#5BE584,#25D366 55%,#128C4A);box-shadow:0 8px 22px -6px rgba(37,211,102,.6),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -2px 4px rgba(0,0,0,.2)}
+.icone-wpp::after{content:"";position:absolute;inset:-4px;border-radius:19px;border:1.5px solid rgba(37,211,102,.6);animation:onda 2.2s ease-out infinite}
+@keyframes onda{from{opacity:1;transform:scale(.92)}to{opacity:0;transform:scale(1.18)}}
+.c-wpp:hover .seta{background:#25D366}
 .icone-vidro{background:rgba(255,255,255,.08);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),inset 0 0 0 1px rgba(255,255,255,.1)}
 .icone svg{color:#fff}
 .textos{flex:1;min-width:0}
@@ -157,6 +161,7 @@ svg{width:1em;height:1em}
   <symbol id="i-globo" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
   <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></symbol>
   <symbol id="i-janelas" viewBox="0 0 24 24"><rect x="2.5" y="4" width="14" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="15" y="9" width="6.5" height="11" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 7.5h14" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-wpp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 01-4.8-1.31l-.34-.2-3.57.93.95-3.48-.22-.36a9.41 9.41 0 01-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 012.76 6.67c0 5.2-4.24 9.43-9.44 9.43zm8.03-17.47A11.3 11.3 0 0012.05.7C5.8.7.7 5.79.7 12.05c0 2 .52 3.95 1.52 5.67L.6 23.3l5.72-1.5a11.33 11.33 0 005.42 1.38h.01c6.25 0 11.35-5.09 11.35-11.35 0-3.03-1.18-5.88-3.32-8.02z"/></symbol>
   <symbol id="i-cadeado" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 11V8a4 4 0 018 0v3" fill="none" stroke="currentColor" stroke-width="2.4"/></symbol>
 </svg>
 
@@ -217,8 +222,17 @@ svg{width:1em;height:1em}
       </div>
     </a>
 
+    <!-- WHATSAPP -->
+    <a class="botao vidro c-wpp entra" style="--d:9" id="btnWpp" href="#" target="_blank" rel="noopener" data-luz>
+      <div class="rotulo">
+        <span class="icone icone-wpp"><svg><use href="#i-wpp"/></svg></span>
+        <span class="textos"><strong>Quero meu site</strong><span>Fale com a gente no WhatsApp</span></span>
+        <span class="seta"><svg><use href="#i-seta"/></svg></span>
+      </div>
+    </a>
+
     <!-- 2. INSTAGRAM -->
-    <a class="botao vidro entra" style="--d:9" href="https://www.instagram.com/siteexpress.oficial/" target="_blank" rel="noopener" data-luz>
+    <a class="botao vidro entra" style="--d:10" href="https://www.instagram.com/siteexpress.oficial/" target="_blank" rel="noopener" data-luz>
       <div class="rotulo">
         <span class="icone icone-insta"><svg><use href="#i-insta"/></svg></span>
         <span class="textos"><strong>Instagram</strong><span>@siteexpress.oficial</span></span>
@@ -227,7 +241,7 @@ svg{width:1em;height:1em}
     </a>
 
     <!-- 3. EXEMPLOS -->
-    <a class="botao vidro c-ex entra" style="--d:10" href="../#demos" data-luz>
+    <a class="botao vidro c-ex entra" style="--d:11" href="../#demos" data-luz>
       <div class="rotulo">
         <span class="icone icone-vidro"><svg><use href="#i-janelas"/></svg></span>
         <span class="textos"><strong>Exemplos de sites</strong><span>Modelos de lojas e sites</span></span>
@@ -242,13 +256,17 @@ svg{width:1em;height:1em}
 
   </nav>
 
-  <footer class="rodape entra" style="--d:11">
+  <footer class="rodape entra" style="--d:12">
     <span class="marca"><svg><use href="#estrela"/></svg>siteexpress</span>
     <span>© 2026 Site Express · Sites profissionais em até 2 dias</span>
   </footer>
 </main>
 
 <script>
+/* ---- WhatsApp: só números, com 55 + DDD (ex.: "5511912345678") ---- */
+const WHATSAPP = "5519998565950";
+document.getElementById("btnWpp").href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Oi! Vim pelo Instagram e quero meu site de R$250.")}`;
+
 /* ---- exemplos (dobrados para a fila girar sem emenda) ---- */
 const EX = [
   ["simple","Loja nichada · Skin care"],
