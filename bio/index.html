@@ -152,8 +152,23 @@ svg{width:1em;height:1em}
 @media (max-width:360px){.chamada{font-size:29px}.ex{width:160px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.entra{opacity:1;transform:none;filter:none}}
 </style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1474938187402367');
+fbq('track','PageView');
+// clique em qualquer botão do WhatsApp = Contato
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(a)fbq('track','Contact');},true);
+</script>
 </head>
 <body>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1474938187402367&ev=PageView&noscript=1"></noscript>
+
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="estrela" viewBox="0 0 48 48"><path d="M24 24L24.00 45.50M24 24L14.67 43.37M24 24L7.19 37.41M24 24L3.04 28.78M24 24L3.04 19.22M24 24L7.19 10.59M24 24L14.67 4.63M24 24L24.00 2.50M24 24L33.33 4.63M24 24L40.81 10.59M24 24L44.96 19.22M24 24L44.96 28.78M24 24L40.81 37.41M24 24L33.33 43.37" stroke="#1F7BFF" stroke-width="3.1" stroke-linecap="round" fill="none"/></symbol>
